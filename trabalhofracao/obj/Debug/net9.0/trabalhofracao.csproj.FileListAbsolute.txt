@@ -1,0 +1,14 @@
+C:\Users\malum\trabalhofracao\bin\Debug\net9.0\trabalhofracao.exe
+C:\Users\malum\trabalhofracao\bin\Debug\net9.0\trabalhofracao.deps.json
+C:\Users\malum\trabalhofracao\bin\Debug\net9.0\trabalhofracao.runtimeconfig.json
+C:\Users\malum\trabalhofracao\bin\Debug\net9.0\trabalhofracao.dll
+C:\Users\malum\trabalhofracao\bin\Debug\net9.0\trabalhofracao.pdb
+C:\Users\malum\trabalhofracao\obj\Debug\net9.0\trabalhofracao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\malum\trabalhofracao\obj\Debug\net9.0\trabalhofracao.AssemblyInfoInputs.cache
+C:\Users\malum\trabalhofracao\obj\Debug\net9.0\trabalhofracao.AssemblyInfo.cs
+C:\Users\malum\trabalhofracao\obj\Debug\net9.0\trabalhofracao.csproj.CoreCompileInputs.cache
+C:\Users\malum\trabalhofracao\obj\Debug\net9.0\trabalhofracao.dll
+C:\Users\malum\trabalhofracao\obj\Debug\net9.0\refint\trabalhofracao.dll
+C:\Users\malum\trabalhofracao\obj\Debug\net9.0\trabalhofracao.pdb
+C:\Users\malum\trabalhofracao\obj\Debug\net9.0\trabalhofracao.genruntimeconfig.cache
+C:\Users\malum\trabalhofracao\obj\Debug\net9.0\ref\trabalhofracao.dll
